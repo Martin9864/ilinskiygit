@@ -1,5 +1,2 @@
 Первый файл
-dfdsrdrsdrfndrf
-dndrndrndrndrn
-
-drdrhdrhrdhrhr
+Другое изменение в master
